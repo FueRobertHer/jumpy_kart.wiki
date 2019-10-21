@@ -2,7 +2,6 @@
 
 - Root
   - App
-<br>
 
 #### These routes, defined in "App", will render components
 
