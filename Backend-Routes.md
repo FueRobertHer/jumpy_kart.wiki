@@ -1,8 +1,6 @@
 # Backend Routes
 
-GET /api/players - return all players, sorted in order from lowest to highest score
-POST /api/players - create new player
+POST /api/users - create new player
 
-GET /api/hats/:id - get hat from backend
-GET /api/hats     - index page for hats
-
+PATCH /api/users/update - update user coins
+GET /api/users/highscore - fetch coin count for players
