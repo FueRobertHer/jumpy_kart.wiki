@@ -7,4 +7,4 @@ Welcome to the Jumpy Kart wiki!
 - [Sample State](Sample-State)
 - [MVP List](MVP-List)
 - [Frontend Routes + Components](Frontend-Routes---Components)
-- [Backend Routes](https://github.com/FueRobertHer/jumpy_kart/wiki/Backend-Routes)
+- [Backend Routes](Backend-Routes)
