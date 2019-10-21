@@ -1,42 +1,36 @@
+## Redux State
+
 ```js
-
 {
-  "entities": {
-    "users": [
-      {
-        "id": 1,
-        "pos": [x, y],
-        "score": 1000,
-        "image": "kart.svg",
-        "color": "red",
-        "hat" : "crown.svg",
-        "coins" : 100,
-      }
-    ],
-    "things": [
-      {
-        "pos": [x, y],
-        "image": "hazard.png"
-      }
-    ],
-    "coins": [
-      {
-        "pos" : [x, y],
-        "image": "coin.png"
-      }
-    ],
-    "items": [
-      {
-        "pos": [x, y],
-        "image": "banana.svg",
-        "type": "banana"
-      }
-    ]
-  },
-  "ui": {
-    "timeLeft": 120,
-      "roundsLeft": 3
-  }
+  "userReducer": [
+    {
+      "id": 1,
+      "coins" : 100
+    }
+  ]
 }
+```
 
+---
+
+## Backend Game "State"
+#### This data is sent from game instance to each user to be used for canvas drawing
+
+```js
+  {
+    pipes: {
+      pos: [100, 200],
+      width: 51,
+      height: 400
+    },
+    items: {
+      pos: [350, 100],
+      type: 'banana'
+    },
+    playerInfoObject: {
+      id: 1234567890,
+      pos: [523, 299],
+      sprite: 'mario'
+    }
+  }
 ```
